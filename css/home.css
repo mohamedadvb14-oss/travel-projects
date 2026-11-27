@@ -1,0 +1,19 @@
+/* ==========================================================
+   home.css — الصفحة الرئيسية: الهيرو وصندوق البحث و"ليه تختارنا" والاقتباسات والـ CTA. — index.html + en/index.html
+   ========================================================== */
+.home-hero{background:var(--grad-hero);background-size:cover;background-position:center;color:var(--white);padding:7rem 0 6rem;border-radius:0 0 48px 48px}
+.home-hero h1{max-width:18ch}
+.home-hero p{margin:1rem 0 2.6rem;max-width:55ch;font-size:1.15rem;color:rgba(255,255,255,.88)}
+.home-hero .btn--primary{background:var(--white);color:var(--ink)}.home-hero .btn--primary:hover{background:var(--accent)}
+.home-hero .btn--outline{border-color:var(--white);color:var(--white)}.home-hero .btn--outline:hover{background:var(--white);color:var(--ink)}
+.home-search{background:var(--sky);color:var(--ink);padding:1.4rem 1.6rem;border-radius:var(--radius);box-shadow:var(--shadow-lg);display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;align-items:end}
+.home-search .form__group{margin:0}
+.home-search .form__input{border-radius:999px;border-color:transparent;background:var(--white)}
+.home-search .form__input,.home-search .btn{min-height:56px}
+.home-why{text-align:center;padding:2rem 1.4rem;background:var(--sky);border-radius:var(--radius)}
+.home-why span{display:grid;place-items:center;width:4.6rem;height:4.6rem;margin:0 auto .9rem;font-size:2.1rem;background:var(--white);border-radius:50%;box-shadow:var(--shadow-sm)}
+.home-why p{color:var(--muted)}
+.home-quote{background:var(--sky);border-inline-start:6px solid var(--accent);padding:1.6rem 1.8rem;border-radius:var(--radius)}
+.home-quote strong{display:block;margin-top:.7rem;color:var(--accent-text)}
+.home-cta{text-align:center;background:radial-gradient(60% 120% at 50% 130%,rgba(242,153,46,.55),transparent 65%),var(--primary-dark);color:var(--white)}.home-cta p{margin-bottom:1.6rem;opacity:.9}
+.home-cta .btn--primary{background:var(--white);color:var(--ink)}.home-cta .btn--primary:hover{background:var(--accent)}

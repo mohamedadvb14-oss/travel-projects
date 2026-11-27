@@ -1,0 +1,31 @@
+/* ==========================================================
+   base.css — الأساس: المتغيرات (الألوان، الخطوط، الزوايا، الظلال) + إعادة الضبط + الـ container والـ grid. غيّر الألوان من أول :root. — مشترك لكل الصفحات
+   ========================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;700;900&display=swap');
+:root{
+  --primary:#1F2726;--primary-dark:#161C1B;--primary-soft:#3A4644;
+  --accent:#F2992E;--accent-dark:#DB8217;--accent-text:#B35F00;
+  --sky:#EAEBE6;--ink:#1D2423;--muted:#666C6A;--bg:#FFFFFF;--white:#fff;--line:#D9DBD4;
+  --radius:28px;--radius-sm:16px;--space:1rem;
+  --shadow-sm:0 2px 10px rgba(0,0,0,.05);
+  --shadow:0 10px 28px rgba(0,0,0,.09);
+  --shadow-lg:0 22px 48px rgba(0,0,0,.18);
+  --grad-hero:linear-gradient(rgba(20,26,25,.55),rgba(20,26,25,.82)),var(--hero-img,radial-gradient(70% 90% at 85% 100%,#C9731B,transparent 65%),linear-gradient(135deg,#2B3836,#161C1B));
+  --hero-img:url(../images/places/p01-1-1200.jpg); /* صورة هيرو الصفحة الرئيسية والوجهات: غيّر المسار لأي صورة */
+  --font:'Cairo',Tahoma,sans-serif
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.85;font-weight:400;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}ul{list-style:none}
+h1,h2,h3{line-height:1.3}
+h1{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:400;line-height:1.2}
+h2{font-size:clamp(1.6rem,3vw,2.3rem);font-weight:500;margin-bottom:var(--space)}
+h3{font-size:1.2rem;font-weight:700}
+h1 strong,h1 b,h2 strong,h2 b{font-weight:900}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent);color:var(--ink)}
+.container{width:min(1180px,92%);margin-inline:auto}
+.section{padding:5rem 0}.section--sky{background:var(--sky)}
+.section__sub{color:var(--muted);margin-bottom:2.2rem;max-width:60ch;font-size:1.05rem}
+.grid{display:grid;gap:1.6rem}.grid--2{grid-template-columns:repeat(2,1fr)}.grid--3{grid-template-columns:repeat(3,1fr)}.grid--4{grid-template-columns:repeat(4,1fr)}

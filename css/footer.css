@@ -1,0 +1,6 @@
+/* ==========================================================
+   footer.css — الفوتر. — مشترك
+   ========================================================== */
+.footer{background:var(--sky);color:var(--ink);padding:4.5rem 0 1.4rem;margin-top:0;border-radius:40px 40px 0 0}
+.footer h3{color:var(--ink);font-size:1.5rem;font-weight:800;margin-bottom:.9rem}.footer li{margin-bottom:.45rem;color:var(--muted)}.footer a{transition:color .2s}.footer a:hover{color:var(--accent-text)}
+.footer__copy{border-top:1px solid #C9CBC3;margin-top:2.5rem;padding-top:1.2rem;text-align:center;font-size:.85rem;color:var(--muted)}

@@ -1,0 +1,11 @@
+/* ==========================================================
+   trips.css — صفحة الرحلات: الكروت والجدول والأسئلة الشائعة. — trips.html
+   ========================================================== */
+.trip-card--hot{outline:3px solid var(--accent);outline-offset:-3px;box-shadow:0 12px 32px rgba(242,153,46,.3)}
+.trip-list li::before{content:"✓ ";color:var(--accent-text);font-weight:900}.trip-list{margin-bottom:1rem;font-size:.95rem}
+.trip-table-wrap{overflow-x:auto;border-radius:var(--radius);box-shadow:var(--shadow-sm);border:1px solid var(--line)}.trip-table{width:100%;border-collapse:collapse;background:var(--white)}
+.trip-table th,.trip-table td{padding:.9rem 1.1rem;border:1px solid var(--line);text-align:center}.trip-table th{background:var(--primary);color:var(--white);border-color:var(--primary)}
+.trip-table tr:nth-child(even) td{background:var(--sky)}
+.trip-faq details{background:var(--sky);border-radius:var(--radius-sm);padding:1rem 1.4rem;margin-bottom:.8rem;transition:box-shadow .2s}
+.trip-faq details[open]{box-shadow:var(--shadow)}
+.trip-faq summary{cursor:pointer;font-weight:700}.trip-faq summary:hover{color:var(--accent-text)}.trip-faq p{margin-top:.6rem;color:var(--muted)}

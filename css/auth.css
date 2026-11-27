@@ -1,0 +1,7 @@
+/* ==========================================================
+   auth.css — صفحة تسجيل الدخول/الحساب. — auth.html
+   ========================================================== */
+.auth-wrap{display:grid;grid-template-columns:1fr 1fr;gap:2rem;max-width:900px;margin:auto}
+.auth-box{background:var(--primary);color:var(--white);border-radius:var(--radius);padding:2.3rem;box-shadow:var(--shadow)}
+.auth-box h2{font-size:1.5rem;font-weight:700}
+.auth-box .btn--primary{background:var(--white);color:var(--ink)}.auth-box .btn--primary:hover{background:var(--accent)}

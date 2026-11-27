@@ -1,0 +1,14 @@
+/* ==========================================================
+   header.css — الهيدر والقائمة العلوية وزر اللغة. — مشترك
+   ========================================================== */
+.header{background:rgba(22,28,27,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:var(--white);position:sticky;top:0;z-index:10;box-shadow:0 4px 20px rgba(0,0,0,.25)}
+.header__bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:76px}
+.header__logo{font-size:1.65rem;font-weight:900;color:var(--accent)}
+.nav{display:flex;align-items:center;gap:1.6rem;font-weight:700}
+.nav a{color:rgba(255,255,255,.92);transition:color .2s}
+.nav a:hover,.nav a.is-active{color:var(--accent)}
+.nav .btn{background:var(--white);color:var(--ink);padding:.55rem 1.6rem;box-shadow:none}
+.nav .btn:hover{background:var(--accent);color:var(--ink)}
+.header__toggle,.header__burger{display:none}
+.header__lang{border:2px solid rgba(255,255,255,.5);color:var(--white)!important;padding:.15rem 1rem;border-radius:999px;font-weight:700}
+.header__lang:hover{background:var(--white);border-color:var(--white);color:var(--ink)!important}
