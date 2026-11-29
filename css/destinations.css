@@ -1,8 +1,0 @@
-/* ==========================================================
-   destinations.css — صفحة الوجهات: هيدر الصفحة وفلتر الدول وشبكة الأماكن. — destinations.html
-   ========================================================== */
-.dest-head{background:var(--grad-hero);background-size:cover;background-position:center;color:var(--white);padding:5rem 0;border-radius:0 0 48px 48px}
-.dest-filter{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:2.2rem}
-.dest-filter a{padding:.5rem 1.4rem;border:none;border-radius:999px;background:var(--sky);font-weight:700;transition:all .2s}
-.dest-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.dest-country{padding-top:1.5rem;margin-bottom:1.5rem;scroll-margin-top:90px}
-.dest-filter a:hover,.dest-filter a.is-active{background:var(--ink);color:var(--white)}

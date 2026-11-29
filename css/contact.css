@@ -1,8 +1,0 @@
-/* ==========================================================
-   contact.css — صفحة التواصل: النموذج وبيانات الاتصال. — contact.html
-   ========================================================== */
-.contact-layout{display:grid;grid-template-columns:3fr 2fr;gap:2rem}
-.contact-layout form{background:var(--primary);color:var(--white);padding:2.2rem;border-radius:var(--radius)}
-.contact-layout form .btn--primary{background:var(--white);color:var(--ink)}.contact-layout form .btn--primary:hover{background:var(--accent)}
-.contact-info{background:var(--primary);color:var(--white);padding:2.2rem;border-radius:var(--radius)}.contact-info li{margin-bottom:.9rem}
-.contact-info a:hover{color:var(--accent)}
